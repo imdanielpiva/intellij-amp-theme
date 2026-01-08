@@ -1,0 +1,53 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+  <id>com.github.imdanielpiva.intellij-amp-theme</id>
+  <name>Amp Theme</name>
+  <vendor url="https://github.com/imdanielpiva">Daniel Piva</vendor>
+  <description><![CDATA[
+<h2>A warm, elegant theme inspired by Amp Code</h2>
+
+<p>
+Amp Theme brings the beautiful, carefully-crafted color palette from <a href="https://ampcode.com">Amp Code</a>'s website to your JetBrains IDE.
+Available in both dark and light variants, optimized for extended coding sessions.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+  <li><strong>Dark & Light Variants</strong>: Choose the theme that suits your environment</li>
+  <li><strong>Warm Color Palette</strong>: Orange accent (#E7894C dark / #D9634F light) with carefully balanced backgrounds</li>
+  <li><strong>High Readability</strong>: Optimized contrast for comfortable extended use</li>
+  <li><strong>Dart & Kotlin Support</strong>: Enhanced syntax highlighting for mobile development</li>
+  <li><strong>Complete Theme</strong>: Includes both UI theme and editor color scheme</li>
+</ul>
+
+<h3>Usage</h3>
+
+<h4>User Interface</h4>
+
+<ul>
+  <li>Head to <strong>Settings</strong> → <strong>Appearance & Behaviour</strong> → <strong>Appearance</strong></li>
+  <li>Select <strong>Amp Dark</strong> or <strong>Amp Light</strong></li>
+</ul>
+
+<h4>Code Editor</h4>
+
+<ul>
+  <li>Head to <strong>Settings</strong> → <strong>Editor</strong> → <strong>Color Scheme</strong></li>
+  <li>Select <strong>Amp Dark</strong> or <strong>Amp Light</strong></li>
+</ul>
+
+<h3>Credits</h3>
+
+<p>Color palette based on the <a href="https://codeberg.org/hanna/amp-theme">Amp Theme for Zed</a> by Hanna Rose.</p>
+
+<p>LICENSE: <a href="https://github.com/imdanielpiva/intellij-amp-theme/blob/main/LICENSE">MIT</a></p>
+]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.github.imdanielpiva.amp-dark" path="/themes/amp-dark.theme.json"/>
+    <themeProvider id="com.github.imdanielpiva.amp-light" path="/themes/amp-light.theme.json"/>
+    <bundledColorScheme id="com.github.imdanielpiva.amp-dark.scheme" path="/themes/AmpDark"/>
+    <bundledColorScheme id="com.github.imdanielpiva.amp-light.scheme" path="/themes/AmpLight"/>
+  </extensions>
+</idea-plugin>
